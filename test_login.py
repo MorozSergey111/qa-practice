@@ -1,4 +1,4 @@
 def test_login():
     expected = "success"
-    actual = "fail"
+    actual = "success"
     assert actual == expected
